@@ -35,6 +35,8 @@ If the file is empty or missing the structure below, create it. If this paper is
 
 Keep `## Papers` in year-descending order, then title. Each entry is one or two sentences: domain, method, and what does or does not transfer to endpoint telemetry.
 
+Separate each paper note under `## Notes` with a line that contains only `---`.
+
 ```markdown
 # Anomaly detection
 
@@ -43,6 +45,10 @@ Keep `## Papers` in year-descending order, then title. Each entry is one or two 
 - [Title](url) (Year, venue or preprint). Domain, method, and what transfers to endpoint telemetry.
 
 ## Notes
+
+### Title (Year)
+
+---
 
 ### Title (Year)
 ```
